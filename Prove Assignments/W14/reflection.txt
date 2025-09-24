@@ -1,0 +1,26 @@
+Please respond thoroughly (at least two sentences for each question) to
+the following three questions.
+
+1. Describe an experience you had this semester where you saw the power of
+functions.
+
+One experience I had this semester where I learned a lot of functions, and noticed what they do, was
+the drawing assignment of weeks 3 and 4. In this activity, I learned how to write functions that 
+call each other to create an image or scenario the way I wanted.
+I also noticed that we could create not only images but programs that are tougher than other 
+professional areas that run with functions and classes like the last one we did in weeks 11, 12, 
+and 13.
+
+2. In your judgment, what is the value of test functions?
+
+Test functions are relevant to prevent and help us find errors in our main program. We can call 
+functions and classes to test each variable and command we have to write in our main program. If 
+everything has passed, we can have sure that the program is running as expected.
+
+3. Describe your process for troubleshooting and fixing a program that
+has a problem. What is one thing you can do to improve your procedure?
+
+My process during the last weeks while trying to fix and troubleshoot my code was difficult, but 
+most of the activities of this semester were easy to write the test program, but the last assignment,
+where I need to create all from scratch, was harder than I expected. But in the end, I tried to 
+search and learn everything I could to test it and make everything run the right way.
